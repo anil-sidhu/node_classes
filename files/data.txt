@@ -1,0 +1,4 @@
+Hello node jsthis is node js
+this is node js
+this is node js
+this is node jsfile updated with sync method
