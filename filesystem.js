@@ -1,7 +1,7 @@
-const fs = require('fs');
+
 
 // fs.writeFileSync("files/user_sync.txt","File with sync function");
-
+// 
 // fs.writeFile("files/user.txt", "Hello node js", (err) => {
 //     if (err) {
 //         console.log(err);

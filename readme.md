@@ -20,7 +20,11 @@ make folder
 read all files from directory
 
 
-<!-- type of module  -->
-Core module 
-Local (Custom) Modules
-third-Party Modules
+type of module
+core modules-> fs,http, os
+custom module-> written by developer
+third party modules -> external  modules
+server in node js
+
+
+
