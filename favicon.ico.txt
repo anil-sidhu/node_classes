@@ -1,1 +1,1 @@
-this is file for/favicon.ico
+this is file for /favicon.ico

@@ -9,6 +9,24 @@
 Array and Object
 
 
+PA-headless
+nuance chat
+Share api
+clinal sarvy 
+CW
+secured payment repo
+prior auth
+
+
+
+12 bnde:
+code setup
+
+
+
+generic | branded
+
+
 //File System
 Make file
 Read file
@@ -26,5 +44,15 @@ custom module-> written by developer
 third party modules -> external  modules
 server in node js
 
+
+
+
+
+make package.json
+import module 
+install uuid
+install nodemon
+app response type
+git ignore
 
 
