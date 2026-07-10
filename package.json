@@ -1,19 +1,24 @@
 {
-  "name": "node-app",
+  "name": "2026",
   "version": "1.0.0",
-  "description": "node js course ",
+  "description": "",
+  "homepage": "https://github.com/anil-sidhu/node_classes#readme",
+  "bugs": {
+    "url": "https://github.com/anil-sidhu/node_classes/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anil-sidhu/node_classes.git"
+  },
   "license": "ISC",
   "author": "",
   "type": "module",
-  "main": "server.js",
+  "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "nodemon server2.js"
-  },
-  "devDependencies": {
-    "nodemon": "^3.1.14"
+    "start": "nodemon app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
-    "uuid": "^14.0.0"
+    "nodemon": "^3.1.14"
   }
 }
