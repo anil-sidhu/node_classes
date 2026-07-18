@@ -1,10 +1,19 @@
 
 import express,{json} from "express"
 import userData from "../models/productModel.js";
+import dbConn from "../utils/dbConfig.js";
 const app = express();
 export const user=(req,resp)=>{
     resp.send(userData)
 }
+
+export const dbUsers=async (req,resp)=>{
+   let [rows] = await dbConn.query("select * from users");
+   console.log(rows);
+    const response={msg:'data fetched',success:true,data:rows}
+    resp.status(200).send(response)
+} 
+
 export const addUser=(req,resp)=>{
     console.log(req.body)
     userData.push(req.body)
